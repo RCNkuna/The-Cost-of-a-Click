@@ -1,0 +1,21 @@
+## Accessibility Cost
+
+This project treats accessibility as cumulative.
+
+Each interaction drains user energy:
+- Contrast subtly drops
+- Motion slows
+- Visual effort increases
+
+The UI never blocks the user.
+It simply becomes harder to endure.
+
+## Reflection
+
+There is no error state.
+
+Only a moment where the user must ask:
+“Why did I keep going?”
+
+This mirrors real products that never say stop —
+they just let users burn out.
